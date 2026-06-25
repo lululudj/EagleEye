@@ -1,0 +1,17 @@
+﻿==== TCP probe on 192.168.18.38 ====
+  port 9295  OPEN
+
+==== HTTP GET http://192.168.18.38:9295/ ====
+  EXC: 使用“0”个参数调用“GetResponse”时发生异常:“远程服务器返回错误: (403) 已禁止。”
+
+==== HTTP GET http://192.168.18.38:8080/ and :80/ ====
+  :8080 EXC: 使用“0”个参数调用“GetResponse”时发生异常:“操作超时”
+  :80 EXC: 使用“0”个参数调用“GetResponse”时发生异常:“操作超时”
+
+==== MAC vendor lookup ====
+  80:60:b7 -> CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+  d8:76:ae -> HUAWEI TECHNOLOGIES CO.,LTD
+  f4:f6:47 -> lookup failed: 远程服务器返回错误: (429) Too Many Requests。
+  4c:b0:08 -> Shenzhen Gwelltimes Technology Co.,Ltd
+  d2:b9:bd -> lookup failed: 远程服务器返回错误: (429) Too Many Requests。
+  b8:c3:85 -> lookup failed: 远程服务器返回错误: (429) Too Many Requests。

@@ -1,0 +1,49 @@
+
+
+=============================================================== JSON 报告 ===
+
+{
+  "findings_count": 4,
+  "findings": [
+    {
+      "type": "displacement",
+      "severity": "warning",
+      "title": "章节顺序异常：「历史」应在「前沿技术」之前",
+      "description": "「历史发展」类内容通常是「前沿技术」类内容的前提或背景，但出现在其之后，可能导致读者缺乏必要上下文。",
+      "suggestion": "考虑将「历史发展」调整到「前沿技术」之前。",
+      "start_line": 43,
+      "end_line": 55,
+      "text_snippet": "历史发展"
+    },
+    {
+      "type": "structure",
+      "severity": "error",
+      "title": "空内容节：「技术对比」",
+      "description": "「技术对比」标题下没有任何正文内容，仅存在标题骨架。",
+      "suggestion": "为「技术对比」补充正文内容，或移除该空标题。",
+      "start_line": 77,
+      "end_line": 77,
+      "text_snippet": "技术对比"
+    },
+    {
+      "type": "structure",
+      "severity": "error",
+      "title": "空内容节：「框架对比」",
+      "description": "「框架对比」标题下没有任何正文内容，仅存在标题骨架。",
+      "suggestion": "为「框架对比」补充正文内容，或移除该空标题。",
+      "start_line": 79,
+      "end_line": 79,
+      "text_snippet": "框架对比"
+    },
+    {
+      "type": "structure",
+      "severity": "error",
+      "title": "空内容节：「成本对比」",
+      "description": "「成本对比」标题下没有任何正文内容，仅存在标题骨架。",
+      "suggestion": "为「成本对比」补充正文内容，或移除该空标题。",
+      "start_line": 81,
+      "end_line": 81,
+      "text_snippet": "成本对比"
+    }
+  ]
+}
